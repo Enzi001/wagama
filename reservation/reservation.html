@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Reservations</title>
+    <link rel="stylesheet" href="reservation.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>My Reservation</h1>
+      <a class="back" href="../foods/index.html">← Back</a>
+    </header>
+
+    <main class="wrap">
+      <section class="card">
+        <h2>Find my orders</h2>
+
+        <form id="lookupForm" class="lookup">
+          <input
+            id="phoneInput"
+            type="tel"
+            placeholder="Enter phone number (ex: 99112233)"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <p class="hint">Tip: Нэг удаа хайсны дараа phone чинь хадгалагдана.</p>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <h2>Your orders</h2>
+          <button id="refreshBtn" class="ghost">Refresh</button>
+        </div>
+
+        <div id="status" class="status">Enter phone to see your orders.</div>
+        <div id="orders" class="orders"></div>
+      </section>
+    </main>
+
+    <script src="reservation.js"></script>
+  </body>
+</html>

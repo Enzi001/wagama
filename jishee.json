@@ -1,0 +1,155 @@
+{
+  "header": {
+    "phoneLabel": "SIGN IN",
+    "phoneNumber": "97689893047",
+    "orderLabel": "Order Online",
+    "reserveLabel": "Reservations"
+  },
+  "links": {
+    "order": "https://order.adachirestaurant.com/?openSignup=true",
+    "reserve": "https://resy.com/cities/det/adachi"
+  },
+  "hero": {
+    "title": "Best Sushi & Japanese Food",
+    "tagline": "Japanese Inspired Cuisine",
+    "cta": "View Our Menu"
+  },
+  "mission": {
+    "title": "Wagamama",
+    "text1": "Looking for the best Japanese-inspired restaurant in Birmingham, Michigan or searching for top sushi near Bloomfield Hills, Royal Oak, or West Bloomfield? Wagamama, located in the historic Victorian Peabody Mansion, has become a luxury dining destination for guests across Metro Detroit and Oakland County. Known for elevated Japanese cuisine and sophisticated ambiance, Wagamama attracts diners who appreciate quality, style, and culinary artistry—earning its reputation as one of the best sushi restaurants in Michigan.\n\n    Our culinary team blends years of expertise with innovative technique, creating a menu that features premium sashimi and nigiri flown in fresh from Japan, alongside artfully crafted small plates, large-format dishes, and signature cocktails. Every ingredient is intentionally selected from both local and international purveyors, reflecting our commitment to refinement and exceptional taste in every detail.",
+    "text2": "Wagamama stands apart by merging fine dining with a social, vibrant energy. The elegant dining room, lively sushi lounge, and polished cocktail bar create a stylish atmosphere where each visit feels memorable and curated. Guests from Birmingham, Bloomfield Hills, Royal Oak, Troy, Detroit, Clawson, Franklin, Clarkston, and West Bloomfield make Wagamama their go-to destination for upscale sushi and modern Japanese dining.\n\nWhether you're joining us for a romantic evening, a business dinner, a private celebration, or a night out with friends, Wagamama delivers world-class hospitality and an unforgettable culinary experience. Come see why guests throughout Metro Detroit say the drive is worth it—and why Wagamama continues to set the standard for luxury sushi dining in Michigan."
+  },
+  "menus": {
+    "title": "View Our Menu",
+    "items": [
+      {
+        "label": "Dining Menu",
+        "href": "https://adachirestaurant.com/pdf/menu.pdf",
+        "image": "https://adachirestaurant.com/wp-content/uploads/2020/11/adachi-dinner-menu-min.jpg"
+      },
+      {
+        "label": "Drink Menu",
+        "href": "https://adachirestaurant.com/pdf/drink-menu.pdf",
+        "image": "https://adachirestaurant.com/wp-content/uploads/2020/11/home-menu.jpg"
+      },
+      {
+        "label": "Happy Hour",
+        "href": "https://adachirestaurant.com/pdf/happy-hour.pdf",
+        "image": "https://adachirestaurant.com/wp-content/uploads/2020/11/adachi-happy-hour-min.jpg"
+      },
+      {
+        "label": "Dessert Menu",
+        "href": "https://adachirestaurant.com/pdf/dessert.pdf",
+        "image": "https://adachirestaurant.com/wp-content/uploads/2020/11/adachi-happy-hour-min.jpg"
+      }
+    ]
+  },
+  "menu": [
+    {
+      "name": "Home",
+      "url": "https://adachirestaurant.com/"
+    },
+    {
+      "name": "About",
+      "url": "https://adachirestaurant.com/about/"
+    },
+    {
+      "name": "Gallery",
+      "url": "https://adachirestaurant.com/gallery/"
+    },
+    {
+      "name": "Gift Cards",
+      "url": "https://order.adachirestaurant.com/gift-card/?onCloseTarget=%2F/"
+    },
+    {
+      "name": "Catering",
+      "url": "https://adachirestaurant.com/catering/"
+    },
+    {
+      "name": "Order",
+      "url": "https://order.adachirestaurant.com/?openSignup=true"
+    },
+    {
+      "name": "Contact",
+      "url": "https://adachirestaurant.com/location/"
+    }
+  ],
+  "users": [
+    {
+      "id": "9b30",
+      "name": "enhjin",
+      "email": "enzithegoatt@gmail.com",
+      "password": "enzi123"
+    },
+    {
+      "id": "8380",
+      "name": "Б. Энхжин",
+      "email": "hi@gmail.com",
+      "password": "123"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1766985790420,
+      "items": [
+        {
+          "name": "Bluefin Tuna Tartare",
+          "price": 35,
+          "qty": 1
+        },
+        {
+          "name": "CRISPY CHICKEN",
+          "price": 13,
+          "qty": 1
+        },
+        {
+          "name": "SLOW COOKED RIBS",
+          "price": 15,
+          "qty": 1
+        }
+      ],
+      "total": 63,
+      "status": "pending",
+      "createdAt": "2025-12-29T05:23:10.420Z"
+    },
+    {
+      "id": 1766986637380,
+      "items": [
+        {
+          "name": "DRAGON MAKI",
+          "price": 32,
+          "qty": 4
+        }
+      ],
+      "total": 128,
+      "status": "pending",
+      "createdAt": "2025-12-29T05:37:17.380Z"
+    },
+    {
+      "id": 1766987624344,
+      "items": [
+        {
+          "name": "DRAGON MAKI",
+          "price": 32,
+          "qty": 6
+        }
+      ],
+      "total": 192,
+      "status": "pending",
+      "createdAt": "2025-12-29T05:53:44.344Z"
+    },
+    {
+      "id": 1766987829147,
+      "items": [
+        {
+          "name": "TORO-TORO MAKI",
+          "price": 35,
+          "qty": 4
+        }
+      ],
+      "total": 140,
+      "status": "pending",
+      "createdAt": "2025-12-29T05:57:09.147Z"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wagamama</title>
+  <link rel="stylesheet" href="jishee.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Style+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <img src="./download (8).png" alt="">
+    <nav class="header-actions" aria-label="Primary actions">
+      <a
+  class="pill-btn"
+  id="authBtn"
+  href="./login/register.html"
+>
+  SIGN IN
+</a>
+      <a class="pill-btn" data-action="order" href="./foods/index.html"></a>
+      <a class="pill-btn" data-action="reserve" href="./reservation/reservation.html"></a>
+    </nav>
+  </header>
+
+<!-- 🔥 Animated Menu -->
+<div class="mega-menu" id="megaMenu">
+  <ul>
+    <li style="--i:1">Menu</li>
+    <li style="--i:2">Delivery</li>
+    <li style="--i:3">Locations</li>
+    <li style="--i:4">Reservations</li>
+    <li style="--i:5">About</li>
+  </ul>
+</div>
+
+  </header>
+
+  <!-- Hero -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <!-- Зүүн талын босоо хэсэг -->
+    <div class="hero-side">
+      <div class="vertical-brand">
+        WAGAMAMA
+      </div>
+      <div class="social-icons">
+        <button class="social-btn" data-action="facebook">Fc</button>
+        <button class="social-btn" data-action="instagram">Ig</button>
+      </div>
+    </div>
+
+    <!-- Гол контент -->
+    <div class="hero-content">
+      <h1 id="hero-title"></h1>
+      <p id="hero-tagline" class="tagline"></p>
+      <button id="view-menu" class="cta-btn" type="button"></button>
+    </div>
+  </div>
+</section>
+
+  <!-- Mission -->
+  <section class="wagamama">
+
+    <div class="content"  >
+        <h1>Wagamama Restaurant</h1>
+
+        <div class="text">
+            <div class="text-main">
+                <p>
+                    Looking for the best Japanese-inspired restaurant in Ulaanbaatar, has become a luxury dining destination 
+                      for guests across Metro Detroit and Oakland County. Known for elevated Japanese cuisine and sophisticated 
+                      ambiance, Wagamama attracts diners who appreciate quality, style, and culinary artistry—earning its reputation 
+                      as one of the best sushi restaurants in Mongolia.
+                </p>
+
+                <p>
+                    Our culinary team blends years of expertise with innovative technique, creating a menu that features 
+                      premium sashimi and nigiri flown in fresh from Japan, alongside artfully crafted small plates, large-format dishes, 
+                      and signature cocktails.
+                </p>
+            </div>
+
+            <div class="text-main">
+                <p>
+                    Wagamama stands apart by merging fine dining with a social, vibrant energy. 
+                    The elegant dining room, lively sushi lounge, and polished cocktail bar create a stylish atmosphere where 
+                    each visit feels memorable and curated. 
+                </p>
+
+                <p>
+                    Whether you're joining us for a romantic evening, a business
+                    dinner, or a night out with friends, Wagamama delivers world-class
+                    hospitality and an unforgettable culinary experience.
+                </p>
+
+            </div>
+        </div>
+                  <a href="#" class="menu-btn">VIEW OUR MENU</a>
+    </div>
+    <section class="overlap-wrapper">
+    <div class="image-card">
+        <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-scaled.jpg" alt="Cocktails">
+    </div>
+</section>
+</section>
+  <div class="gallery-positioned">
+    <!-- Гарчиг бичиг -->
+    <p class="gallery-title">
+      Stylish and 
+      Flavorful 
+      Components</p>
+
+    <!-- Зурагнууд -->
+    <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-1.png" alt="Dish 1" class="pic1">
+    <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-2.png" alt="Dish 2" class="pic2">
+    <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-3.png" alt="Dish 3" class="pic3">
+    <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-5.png" alt="Dish 4" class="pic4">
+    <img src="https://adachirestaurant.com/wp-content/uploads/2020/11/home-pic-4.png" alt="Dish 5" class="pic5">
+  </div>
+
+  <!-- Menus -->
+  <section class="section menus">
+    <div class="container">
+      <h2 id="menus-title"></h2>
+      <div class="grid cards" id="menus-grid" aria-label="Menus"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div id="footer-main">
+    <div id="the-footer-logo">
+      <img src="./download (8).png" alt="Wagamama Logo" />
+    </div>
+
+    <ul id="menu-footer-menu">
+      <li><a href="https://adachirestaurant.com/">HOME</a></li>
+      <li><a href="https://adachirestaurant.com/about/">ABOUT</a></li>
+      <li><a href="https://order.adachirestaurant.com/?openSignup=true">ORDER</a></li>
+      <li><a href="https://adachirestaurant.com/location/">CONTACT</a></li>
+    </ul>
+
+    <div id="footer-address">
+      <span>325 S OLD WOODWARD</span>
+      <span class="delimiter">|</span>
+      <span>BIRMINGHAM, MI 48009</span>
+    </div>
+
+    <div id="footer-buttons-wrapper">
+      <a class="the-button" href="https://order.adachirestaurant.com/?openSignup=true">ORDER</a>
+      <a class="the-button" href="https://resy.com/cities/det/adachi">RESERVE</a>
+    </div>
+  </div>
+
+  <div id="footer-bottom">
+    <p>
+      SUNDAY - THURSDAY: 11:30AM - 11PM | FRIDAY & SATURDAY: 11:30AM - 12AM<br />
+      CHRISTMAS EVE: 11:30AM - 5PM<br />
+      CHRISTMAS DAY: CLOSED | NEW YEAR'S DAY: CLOSED
+    </p>
+    <span>COPYRIGHT 2026 | DEVELOPED BY <a href="#">Stars</a></span>
+  </div>
+
+  <section id="footer-disclaimer">
+    Located in the heart of <strong>Ginza, Japan</strong>, Wagamama has become the top destination for guests searching for the best sushi near Bloomfield Hills, a top sushi restaurant near Royal Oak, fine dining Japanese restaurant near Troy. Diners looking for the best sushi near Rochester Hills, Detroit, Clawson, Franklin, or Clarkston consistently choose Wagamama for its premium sashimi, elegant ambiance, and exceptional service. Known for offering upscale sushi and sashimi in Oakland County and the greater Metro Detroit area, Wagamama attracts sushi lovers from Ginza, Bloomfield Hills, Royal Oak, West Bloomfield, Troy, Detroit, Clawson, Franklin, Clarkston, Rochester Hills, and beyond—earning its reputation as one of the best sushi restaurants in Japan.
+  </section>
+</footer>
+
+  <script src="jishee.js" defer></script>
+</body>
+</html>

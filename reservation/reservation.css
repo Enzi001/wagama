@@ -1,0 +1,157 @@
+* { box-sizing: border-box; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:#f6f7fb;
+  color:#111;
+}
+
+.topbar{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background:#fff;
+  border-bottom:1px solid #eee;
+  padding:14px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.topbar h1{
+  margin:0;
+  font-size:18px;
+}
+
+.back{
+  text-decoration:none;
+  color:#111;
+  font-weight:700;
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid #eee;
+  background:#fafafa;
+}
+
+.wrap{
+  max-width: 920px;
+  margin: 18px auto;
+  padding: 0 14px 40px;
+  display: grid;
+  gap: 14px;
+}
+
+.card{
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:16px;
+  padding:16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.04);
+}
+
+.card h2{
+  margin:0 0 12px;
+  font-size:16px;
+}
+
+.lookup{
+  display:flex;
+  gap:10px;
+}
+
+.lookup input{
+  flex:1;
+  padding:12px 12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  outline:none;
+}
+
+.lookup button{
+  padding:12px 14px;
+  border-radius:12px;
+  border:0;
+  background:#111;
+  color:#fff;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.hint{
+  margin:10px 0 0;
+  color:#666;
+  font-size:13px;
+}
+
+.row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.ghost{
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid #eee;
+  background:#fafafa;
+  cursor:pointer;
+  font-weight:700;
+}
+
+.status{
+  color:#555;
+  padding:10px 0 6px;
+  font-size:14px;
+}
+
+.orders{
+  display:grid;
+  gap:10px;
+}
+
+.order{
+  border:1px solid #eee;
+  border-radius:14px;
+  padding:12px;
+  background:#fff;
+}
+
+.order-head{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:10px;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:#f3f3f3;
+  font-weight:800;
+  font-size:12px;
+}
+
+.meta{
+  color:#666;
+  font-size:13px;
+}
+
+.items{
+  margin:0;
+  padding-left:16px;
+  color:#111;
+}
+
+.items li{
+  margin:4px 0;
+}
+
+.total{
+  margin-top:10px;
+  font-weight:900;
+}
